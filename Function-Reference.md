@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 278 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 280 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -68,6 +68,7 @@ Alphabetical index of the 278 out-of-the-box prelude functions. Generated from s
 | [config_get](config_get) | Configuration | Read and validate one configuration value through a provider. |
 | [config_get_or](config_get_or) | Configuration | Read and validate one configuration value or use an explicit default. |
 | [config_provider](config_provider) | Configuration | Construct an ordinary configuration provider from an explicit source. |
+| [config_view](config_view) | Configuration | Construct a qualified configuration lookup callable over an explicit provider. |
 | [cons](cons) | Pairs | Construct a pair from two values. |
 | [contains](contains) | string | Check whether `needle` occurs inside `haystack`. |
 | [count](count) | list | Count elements in a list. |
@@ -220,6 +221,7 @@ Alphabetical index of the 278 out-of-the-box prelude functions. Generated from s
 | [scan](scan) | flow | Stateful flow transform driven by `step`. |
 | [secret_get](secret_get) | Configuration | Read and validate one protected secret through a provider. |
 | [secret_get_or](secret_get_or) | Configuration | Read and validate one protected secret or use an explicit protected default. |
+| [secret_view](secret_view) | Configuration | Construct a qualified protected-secret lookup callable over an explicit provider. |
 | [select](select) | Sheets | Return a Sheet containing selected columns. |
 | [self_evaluating?](self_evaluating-p) | syntax | Check whether a quoted expression is self-evaluating. |
 | [send](send) | process | Enqueue `message` for a process mailbox. |
