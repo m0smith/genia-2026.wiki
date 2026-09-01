@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 280 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 281 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -65,6 +65,7 @@ Alphabetical index of the 280 out-of-the-box prelude functions. Generated from s
 | [columns](columns) | Sheets | Return a Sheet's column names in deterministic order. |
 | [compose](compose) | fn | Compose functions right-to-left into one callable. |
 | [concat](concat) | string | Concatenate two strings. |
+| [config_args](config_args) | Configuration | Normalize explicit program arguments into an R10 values-source descriptor. |
 | [config_get](config_get) | Configuration | Read and validate one configuration value through a provider. |
 | [config_get_or](config_get_or) | Configuration | Read and validate one configuration value or use an explicit default. |
 | [config_provider](config_provider) | Configuration | Construct an ordinary configuration provider from an explicit source. |
