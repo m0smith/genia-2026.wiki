@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 281 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 282 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -69,6 +69,7 @@ Alphabetical index of the 281 out-of-the-box prelude functions. Generated from s
 | [config_get](config_get) | Configuration | Read and validate one configuration value through a provider. |
 | [config_get_or](config_get_or) | Configuration | Read and validate one configuration value or use an explicit default. |
 | [config_provider](config_provider) | Configuration | Construct an ordinary configuration provider from an explicit source. |
+| [config_standard](config_standard) | Configuration | Construct the conventional ordered configuration provider snapshot. |
 | [config_view](config_view) | Configuration | Construct a qualified configuration lookup callable over an explicit provider. |
 | [cons](cons) | Pairs | Construct a pair from two values. |
 | [contains](contains) | string | Check whether `needle` occurs inside `haystack`. |
