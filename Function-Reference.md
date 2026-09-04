@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 282 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 285 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -138,6 +138,9 @@ Alphabetical index of the 282 out-of-the-box prelude functions. Generated from s
 | [lambda_params](lambda_params) | syntax | Return the quoted lambda parameter structure. |
 | [last](last) | list | Return the last element as an Option. |
 | [length](length) | list | Count elements in a list. |
+| [lifecycle_child](lifecycle_child) | Lifecycle | Run a child execution scope nested under an active parent scope handle. |
+| [lifecycle_context](lifecycle_context) | Lifecycle | Read inward-only lifecycle context exposed by an entered peer or an ancestor scope. |
+| [lifecycle_scope](lifecycle_scope) | Lifecycle | Run a fresh root execution scope through explicit peer definitions and one work callable. |
 | [lines](lines) | flow | Create a Flow from `stdin`, an incoming Flow, or a list of strings. |
 | [list](list) | list | Build a list from all provided arguments. |
 | [log](log) | I/O | Write values to standard error with a trailing newline. |
