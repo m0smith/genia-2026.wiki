@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 285 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 288 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -117,6 +117,7 @@ Alphabetical index of the 285 out-of-the-box prelude functions. Generated from s
 | [get?](get-p) | option | Compatibility alias for `get(key, target)`. |
 | [head](head) | list | Convenience alias for `take`. |
 | [help](help) | Documentation | Show the public help overview or documentation for one bound name. |
+| [http_operation](http_operation) | HTTP | Construct one inert, closed HTTP operation value with no network IO. |
 | [inc](inc) | math | Increment a number by one. |
 | [index](index) | Retrieval | Construct an opaque retrieval index through an explicit provider boundary. |
 | [input](input) | I/O | Read one line from standard input. |
@@ -139,7 +140,9 @@ Alphabetical index of the 285 out-of-the-box prelude functions. Generated from s
 | [last](last) | list | Return the last element as an Option. |
 | [length](length) | list | Count elements in a list. |
 | [lifecycle_child](lifecycle_child) | Lifecycle | Run a child execution scope nested under an active parent scope handle. |
+| [lifecycle_config](lifecycle_config) | Lifecycle | Bind an already-constructed configuration provider as a reserved, non-shadowable lifecycle peer. |
 | [lifecycle_context](lifecycle_context) | Lifecycle | Read inward-only lifecycle context exposed by an entered peer or an ancestor scope. |
+| [lifecycle_repeat](lifecycle_repeat) | Lifecycle | Run a fresh element execution scope for each consumed list or flow element, exposing reserved element/index context. |
 | [lifecycle_scope](lifecycle_scope) | Lifecycle | Run a fresh root execution scope through explicit peer definitions and one work callable. |
 | [lines](lines) | flow | Create a Flow from `stdin`, an incoming Flow, or a list of strings. |
 | [list](list) | list | Build a list from all provided arguments. |
