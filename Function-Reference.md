@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 294 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 295 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -271,6 +271,7 @@ Alphabetical index of the 294 out-of-the-box prelude functions. Generated from s
 | [tap](tap) | fn | Call `fn(value)` for side effects and return `value` unchanged. |
 | [tee](tee) | flow | Split one input flow into two lazy branch flows. |
 | [template_description](template_description) | Value templates | Return the inert structural description of a supported Template, or absence for an opaque Template. |
+| [template_schema](template_schema) | Value templates | Generate a faithful JSON Schema for a supported inspectable Template, or fail deterministically for an unsupported one. |
 | [text_of_quotation](text_of_quotation) | syntax | Return the contents of a quoted form. |
 | [then_find](then_find) | option | Find `needle` in a string target within a pipeline, returning its index as an Option. |
 | [then_first](then_first) | option | Take the first element of a list target within a pipeline, as an Option. |
