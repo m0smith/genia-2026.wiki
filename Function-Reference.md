@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 293 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 294 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -8,6 +8,7 @@ Alphabetical index of the 293 out-of-the-box prelude functions. Generated from s
 | [absence_context](absence_context) | option | Read the optional context metadata of a structured `none(...)` value. |
 | [absence_meta](absence_meta) | option | Read the full metadata of a structured `none(...)` value as a map. |
 | [absence_reason](absence_reason) | option | Read the reason label of a structured `none(...)` value. |
+| [accumulate](accumulate) | Value templates | Validate a value against an inspectable Template, accumulating every independent path-aware diagnostic. |
 | [actor](actor) | actor | Create an actor with initial state and a message handler. |
 | [actor_alive?](actor_alive-p) | actor | Check whether an actor's worker thread is alive. |
 | [actor_call](actor_call) | actor | Send a message and wait for a reply (synchronous request-reply). |
