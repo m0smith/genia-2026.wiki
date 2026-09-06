@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 296 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 297 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -202,6 +202,7 @@ Alphabetical index of the 296 out-of-the-box prelude functions. Generated from s
 | [rand_int_flow](rand_int_flow) | random | Return a lazy seeded Flow of integers in `[0, n)`. |
 | [range](range) | list | Build a numeric range. |
 | [read_file](read_file) | file | Read a UTF-8 text file from `path`. |
+| [recursive_template](recursive_template) | Value templates | Construct a bounded self-recursive Template through an explicit named reference. |
 | [reduce](reduce) | list | Fold a list from left to right. |
 | [ref](ref) | ref | Create a synchronized ref, optionally with an initial value. |
 | [ref_get](ref_get) | ref | Read the current value from a ref. |
