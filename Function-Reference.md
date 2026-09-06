@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 288 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 292 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -97,6 +97,7 @@ Alphabetical index of the 288 out-of-the-box prelude functions. Generated from s
 | [err](err) | option | Construct a recoverable Outcome failure value `err(reason)`. |
 | [eval](eval) | eval | Evaluate a quoted Genia expression in a metacircular environment. |
 | [evolve](evolve) | flow | Create a Flow by repeatedly applying `step` to the previous value. |
+| [exact_shape](exact_shape) | Value templates | Construct an inspectable exact-shape Template from a field Templates map. |
 | [exact_shape_match](exact_shape_match) | Value templates | Match a value against an exact shape template. |
 | [extend](extend) | eval | Create a child metacircular environment with lambda parameters bound to argument values. |
 | [fields](fields) | awk | Split a row into whitespace-separated fields, keeping the original row first. |
@@ -176,6 +177,7 @@ Alphabetical index of the 288 out-of-the-box prelude functions. Generated from s
 | [nth](nth) | list | Return the element at zero-based index `n` as structured absence-aware Option. |
 | [nth_opt](nth_opt) | list | Compatibility alias for `nth(index, list)`. |
 | [null?](null-p) | Pairs | Return whether a value is the empty pair-list terminator. |
+| [open_shape](open_shape) | Value templates | Construct an inspectable open-shape Template from a field Templates map. |
 | [open_shape_match](open_shape_match) | Value templates | Match a value against an open shape template. |
 | [operands](operands) | syntax | Return the operand tail of a quoted application expression as a pair-chain sequence. |
 | [operator](operator) | syntax | Return the operator/callee part of a quoted application expression. |
@@ -204,6 +206,7 @@ Alphabetical index of the 288 out-of-the-box prelude functions. Generated from s
 | [ref_set](ref_set) | ref | Set a ref to `value` and return `value`. |
 | [ref_update](ref_update) | ref | Apply `updater` to the current ref value atomically and store the result. |
 | [refine](refine) | flow | Apply step functions left-to-right to each incoming flow item. |
+| [refinement](refinement) | Value templates | Construct an inspectable refinement Template from a boolean predicate. |
 | [refinement_match](refinement_match) | Value templates | Match a value against a refinement template. |
 | [render_csv](render_csv) | Sheets | Render an immutable Sheet as deterministic CSV text. |
 | [render_grid](render_grid) | io | Render a simple text grid to stdout. |
@@ -265,6 +268,7 @@ Alphabetical index of the 288 out-of-the-box prelude functions. Generated from s
 | [take](take) | list | Take the first `n` items from a list. |
 | [tap](tap) | fn | Call `fn(value)` for side effects and return `value` unchanged. |
 | [tee](tee) | flow | Split one input flow into two lazy branch flows. |
+| [template_description](template_description) | Value templates | Return the inert structural description of a supported Template, or absence for an opaque Template. |
 | [text_of_quotation](text_of_quotation) | syntax | Return the contents of a quoted form. |
 | [then_find](then_find) | option | Find `needle` in a string target within a pipeline, returning its index as an Option. |
 | [then_first](then_first) | option | Take the first element of a list target within a pipeline, as an Option. |
