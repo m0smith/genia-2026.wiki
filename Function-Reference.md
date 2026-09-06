@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 292 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 293 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -77,6 +77,7 @@ Alphabetical index of the 292 out-of-the-box prelude functions. Generated from s
 | [debug_repr](debug_repr) | I/O | Return the deterministic debug representation of a value. |
 | [dec](dec) | math | Decrement a number by one. |
 | [declassify](declassify) | Configuration | Declassify a protected value with matching explicit authority. |
+| [default_field](default_field) | Value templates | Wrap a field Template with an explicit missing-only default. |
 | [define](define) | eval | Define a name in the current metacircular environment frame. |
 | [derive](derive) | Sheets | Return a Sheet with one derived column. |
 | [diagnostic_error](diagnostic_error) | validation | Create a field/index-aware error diagnostic map. |
