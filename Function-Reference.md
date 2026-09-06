@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 295 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 296 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -19,6 +19,7 @@ Alphabetical index of the 295 out-of-the-box prelude functions. Generated from s
 | [actor_state](actor_state) | actor | Read the current actor state without sending a message. |
 | [actor_status](actor_status) | actor | Return the actor status string. |
 | [actor_stop](actor_stop) | actor | Gracefully stop an actor after draining its mailbox. |
+| [alternatives](alternatives) | Value templates | Construct a structural discriminated-alternative Template selecting one branch by an explicit string discriminator field. |
 | [any?](any-p) | list | Return `true` when any element satisfies a predicate. |
 | [append](append) | list | Concatenate zero or more lists. |
 | [application_expr?](application_expr-p) | syntax | Check whether `expr` is a quoted application form `(app operator operand1 operand2 ...)`. |
