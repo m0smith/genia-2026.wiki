@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 297 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 300 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -100,6 +100,7 @@ Alphabetical index of the 297 out-of-the-box prelude functions. Generated from s
 | [err](err) | option | Construct a recoverable Outcome failure value `err(reason)`. |
 | [eval](eval) | eval | Evaluate a quoted Genia expression in a metacircular environment. |
 | [evolve](evolve) | flow | Create a Flow by repeatedly applying `step` to the previous value. |
+| [exact](exact) | Numeric | Convert a finite Float64 to the exact Decimal it represents, or return an already-exact Integer/Decimal/Rational unchanged. |
 | [exact_shape](exact_shape) | Value templates | Construct an inspectable exact-shape Template from a field Templates map. |
 | [exact_shape_match](exact_shape_match) | Value templates | Match a value against an exact shape template. |
 | [extend](extend) | eval | Create a child metacircular environment with lambda parameters bound to argument values. |
@@ -110,6 +111,7 @@ Alphabetical index of the 297 out-of-the-box prelude functions. Generated from s
 | [first](first) | list | Return the first element as structured absence-aware Option. |
 | [first_opt](first_opt) | list | Compatibility alias for `first(list)`. |
 | [flat_map_some](flat_map_some) | option | Apply the Option-returning function `f` to the inner value of `some(value)`. |
+| [float64](float64) | Numeric | Construct an explicit IEEE-754 binary64 Float64 from an exact numeric value, or return an existing Float64 unchanged. |
 | [flush](flush) | io | Flush an output sink. |
 | [force](force) | Evaluation | Force a delayed promise and return its value. |
 | [format](format) | string | Render `template` by substituting placeholders from `values`. |
@@ -201,6 +203,7 @@ Alphabetical index of the 297 out-of-the-box prelude functions. Generated from s
 | [rand_int](rand_int) | random | Advance an explicit RNG state and return `[next_rng_state, int]`. |
 | [rand_int_flow](rand_int_flow) | random | Return a lazy seeded Flow of integers in `[0, n)`. |
 | [range](range) | list | Build a numeric range. |
+| [rational](rational) | Numeric | Construct an exact reduced Rational from two Integers. |
 | [read_file](read_file) | file | Read a UTF-8 text file from `path`. |
 | [recursive_template](recursive_template) | Value templates | Construct a bounded self-recursive Template through an explicit named reference. |
 | [reduce](reduce) | list | Fold a list from left to right. |
