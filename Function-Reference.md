@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 300 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 301 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -247,6 +247,7 @@ Alphabetical index of the 300 out-of-the-box prelude functions. Generated from s
 | [set_entry_bytes](set_entry_bytes) | File / zip | Return a zip entry with replacement bytes. |
 | [shape](shape) | Sheets | Return a Sheet's row and column counts. |
 | [sheet](sheet) | Sheets | Construct an immutable Sheet from ordered columns. |
+| [sheet_records](sheet_records) | Sheets | Eagerly convert a Sheet to an ordered List of row Maps, preserving raw keys and cells. Zero rows lose column schema; non-Sheet input raises TypeError. |
 | [sleep](sleep) | Simulation | Block the Python reference host for a number of milliseconds. |
 | [some](some) | option | Wrap a present value in the Option success form `some(value)`. |
 | [some?](some-p) | option | Check whether a value is `some(...)`. |
