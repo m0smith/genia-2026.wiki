@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 301 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 304 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -64,6 +64,7 @@ Alphabetical index of the 301 out-of-the-box prelude functions. Generated from s
 | [collect](collect) | flow | Return list data from a list or by materializing a Flow. |
 | [collect_sheet](collect_sheet) | Sheets | Collect homogeneous map records into an immutable Sheet. |
 | [collect_validated](collect_validated) | Validation | Collect Outcome values into clean values and diagnostics. |
+| [column](column) | Sheets | Extract exact Sheet cells into a fresh List in row order using canonical name identity. Reject missing names. |
 | [columns](columns) | Sheets | Return a Sheet's column names in deterministic order. |
 | [compose](compose) | fn | Compose functions right-to-left into one callable. |
 | [concat](concat) | string | Concatenate two strings. |
@@ -156,6 +157,7 @@ Alphabetical index of the 301 out-of-the-box prelude functions. Generated from s
 | [lookup](lookup) | eval | Look up a symbol in a metacircular evaluation environment. |
 | [lower](lower) | string | Convert a string to lowercase. |
 | [map](map) | list | Apply a function to every list element. |
+| [map2](map2) | Collections | Apply an ordinary callee pairwise to equal-length Lists in order. Raw calls pass exact elements and retain Outcome results. |
 | [map_count](map_count) | map | Return the number of entries in a map. |
 | [map_get](map_get) | map | Return the stored value for `key`, or `none("missing-key", {key: key})` when absent. |
 | [map_has?](map_has-p) | map | Report whether a map contains `key`. |
@@ -298,6 +300,7 @@ Alphabetical index of the 301 out-of-the-box prelude functions. Generated from s
 | [validate_record](validate_record) | validation | Compose field validators over one record and return a record-level Outcome. |
 | [validate_required](validate_required) | validation | Require a record field and return an Outcome. |
 | [where](where) | Sheets | Return a Sheet containing rows accepted by a predicate. |
+| [with_column](with_column) | Sheets | Append a canonically distinct column to a fresh Sheet. The values List must match the stored row count. |
 | [write](write) | io | Write the display form of `value` to `sink` without a trailing newline. |
 | [write_file](write_file) | file | Write UTF-8 text content to `path`. |
 | [writeln](writeln) | io | Write the display form of `value` to `sink` followed by a newline. |
