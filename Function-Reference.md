@@ -127,7 +127,7 @@ Alphabetical index of the 306 out-of-the-box prelude functions. Generated from s
 | [http_operation](http_operation) | HTTP | Construct one inert, closed HTTP operation value with no network IO. |
 | [inc](inc) | math | Increment a number by one. |
 | [index](index) | Retrieval | Construct an opaque retrieval index through an explicit provider boundary. |
-| [inner_join](inner_join) | Sheets | Join matching Sheet keys in left-then-right row order, retaining duplicate matches and the left key. |
+| [inner_join](inner_join) | Sheets | Join matching Sheet keys in left-then-right row order, retaining duplicate matches and the left key. The pinned C++ host supports this under `sheet_relational`. |
 | [input](input) | I/O | Read one line from standard input. |
 | [inspect](inspect) | fn | Log `value` for debugging and return it unchanged. |
 | [is_empty](is_empty) | string | Check whether a string is empty. |
@@ -254,7 +254,7 @@ Alphabetical index of the 306 out-of-the-box prelude functions. Generated from s
 | [sleep](sleep) | Simulation | Block the Python reference host for a number of milliseconds. |
 | [some](some) | option | Wrap a present value in the Option success form `some(value)`. |
 | [some?](some-p) | option | Check whether a value is `some(...)`. |
-| [sort_rows](sort_rows) | Sheets | Stably order Sheet rows with a strict-boolean comparator over row pairs. |
+| [sort_rows](sort_rows) | Sheets | Stably order Sheet rows with a strict-boolean comparator over row pairs. The pinned C++ host supports this under `sheet_relational`. |
 | [spawn](spawn) | process | Create a process handle backed by a host-thread mailbox worker. |
 | [split](split) | string | Split `value` on the explicit separator `sep`. |
 | [split_whitespace](split_whitespace) | string | Split a string on runs of whitespace. |
