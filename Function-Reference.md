@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 308 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 309 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -153,6 +153,7 @@ Alphabetical index of the 308 out-of-the-box prelude functions. Generated from s
 | [lifecycle_config](lifecycle_config) | Lifecycle | Bind an already-constructed configuration provider as a reserved, non-shadowable lifecycle peer. |
 | [lifecycle_context](lifecycle_context) | Lifecycle | Read inward-only lifecycle context exposed by an entered peer or an ancestor scope. |
 | [lifecycle_repeat](lifecycle_repeat) | Lifecycle | Run a fresh element execution scope for each consumed list or flow element, exposing reserved element/index context. |
+| [lifecycle_require](lifecycle_require) | Lifecycle | Return a lifecycle result's value, or fail the enclosing scope and keep every inner failure. Accepts one result or a list of them. Call it directly: in a pipeline, an earlier none or err skips it. |
 | [lifecycle_scope](lifecycle_scope) | Lifecycle | Run a fresh root execution scope through explicit peer definitions and one work callable. |
 | [lines](lines) | flow | Create a Flow from `stdin`, an incoming Flow, or a list of strings. |
 | [list](list) | list | Build a list from all provided arguments. |
