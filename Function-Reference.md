@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 313 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 314 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -83,6 +83,7 @@ Alphabetical index of the 313 out-of-the-box prelude functions. Generated from s
 | [datastore_read](datastore_read) | Lifecycle | Read a request lazily as a Flow of Option items. |
 | [datastore_read_sheet](datastore_read_sheet) | Lifecycle | Read a whole read-only result into a Sheet, eagerly. |
 | [datastore_request](datastore_request) | Lifecycle | Build an opaque, provider-dialect request. |
+| [datastore_submit](datastore_submit) | Lifecycle | Submit one provider-dialect change set; protected values are rejected, so store a reference or hash instead. |
 | [debug_repr](debug_repr) | I/O | Return the deterministic debug representation of a value. |
 | [dec](dec) | math | Decrement a number by one. |
 | [declassify](declassify) | Configuration | Declassify a protected value with matching explicit authority. |
