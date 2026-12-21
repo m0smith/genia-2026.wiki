@@ -1,6 +1,6 @@
 # Genia Function Reference
 
-Alphabetical index of the 309 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
+Alphabetical index of the 312 out-of-the-box prelude functions. Generated from source `@doc`/`@meta`; do not edit by hand.
 
 | Function | Category | Summary |
 | --- | --- | --- |
@@ -78,7 +78,10 @@ Alphabetical index of the 309 out-of-the-box prelude functions. Generated from s
 | [contains](contains) | string | Check whether `needle` occurs inside `haystack`. |
 | [count](count) | list | Count elements in a list. |
 | [datastore_capabilities](datastore_capabilities) | Lifecycle | Report the capabilities of a live DataStore handle. |
+| [datastore_get](datastore_get) | Lifecycle | Look up one key on a live DataStore handle. |
 | [datastore_peer](datastore_peer) | Lifecycle | Build a lifecycle peer from an explicit host binding, configuration and authority. |
+| [datastore_read](datastore_read) | Lifecycle | Read a request lazily as a Flow of Option items. |
+| [datastore_request](datastore_request) | Lifecycle | Build an opaque, provider-dialect request. |
 | [debug_repr](debug_repr) | I/O | Return the deterministic debug representation of a value. |
 | [dec](dec) | math | Decrement a number by one. |
 | [declassify](declassify) | Configuration | Declassify a protected value with matching explicit authority. |
